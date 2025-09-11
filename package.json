@@ -3,8 +3,12 @@
     "@tailwindcss/cli": "^4.1.12",
     "tailwindcss": "^4.1.12"
   },
-
   "scripts": {
-    "i": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch"
+    "i": "npx @tailwindcss/cli -i ./src/input.css -o ./dist/output.css --watch",
+    "m":"npx @tailwindcss/cli -i ./src/input.css -o ./dist/final.css --minify"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.6.14"
   }
 }
